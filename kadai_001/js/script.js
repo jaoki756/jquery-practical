@@ -92,7 +92,7 @@
             $sections.each(function() {
                 // セクションの上端が画面の下端に入る位置(画像の読み込みで変わるため毎回計算する)
                 const showPos = Math.max($(this).offset().top - $(window).height(), 0);
-                const shouldShow = posNow > showPos;
+                const shouldShow = posNow > (showPos + 100);
 
                 // 状態が変わらないときは何もしない
                 if (shouldShow === $(this).hasClass('is-show')) return;
